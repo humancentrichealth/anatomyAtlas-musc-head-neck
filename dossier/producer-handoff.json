@@ -1,0 +1,2216 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "MUSC-HEAD-NECK",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3",
+  "producer": "w80-p3-musc-head-neck-complete",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-i",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave80\\musc-head-neck-complete-r3\\canonical\\female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.hmc",
+  "candidateMember": "outputs/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.10d",
+  "fieldMember": "outputs/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.sdfb",
+  "meshTriangleCount": 49916,
+  "reopenMatch": true,
+  "scope": "Bilateral facial expression, mastication, supra- and infrahyoid, cervical, prevertebral and suboccipital muscles. The preserved pretracheal, carotid and interscalene regions distinguish visceral tissues, vessel walls, neural tissue and residual anatomical clearance.",
+  "openScope": "Synthetic adult reference with authored muscle thickness and fascial spans. The intrasheath arterial, venous, tracheal and oesophageal lumina retain their separate identities. The scored regions are registered occupied connective-tissue dissection interfaces. The model uses a representative internal jugular and vagal relation. Subclavian vein remains anterior to anterior scalene. Patient-specific variation, fluid perfusion, cranio-cervical muscle force and clinical acceptance remain pending.",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#pretracheal-visceral-fascial-compartment-lumen": {
+      "side": "mid",
+      "member": "outputs/sections/mid-visceral-interface.json",
+      "sourceSha256": "37d3a22c5f3dd9efdefbe07437b102b163695ff59e100e06b54bc6f0c82f1329",
+      "genuineLumenTriangles": 1785,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 8293,
+      "mode": "occupied-interface",
+      "intactPrimarySha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "intactTissueSection": "outputs/sections/mid-visceral-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+      "intactTissueSourceSha256": "22363025bf7743b5c0c2ef70b0662b243d2ce4ca38bf8fd610df133cebb66c22",
+      "qualifiedIntactTissueTriangles": 3932,
+      "radialDepth": [
+        0,
+        0.941111882821659
+      ],
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/mid-visceral-interface-metrology.json",
+        "sha256": "475b9cafd6217b6e272409a2acf438b5d5111af168c9d07181e595dadb0596e4",
+        "bytes": 7519
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/mid-visceral-interface-metrology.json",
+        "sha256": "475b9cafd6217b6e272409a2acf438b5d5111af168c9d07181e595dadb0596e4",
+        "bytes": 7519
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/mid-visceral-interface-metrology.json",
+        "sha256": "475b9cafd6217b6e272409a2acf438b5d5111af168c9d07181e595dadb0596e4",
+        "bytes": 7519
+      },
+      "nativeWallClearCropRoute": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+        "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+        "bytes": 16550
+      },
+      "sameCoordinateInterfaceProof": "The cavity centroids must fall inside the native interface and an odd parity of preserved tissue contours. Even-nested tracheal, oesophageal or vascular voids and residual clearance are excluded in the intact comparison.",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/mid-visceral-interface-metrology.json",
+          "sha256": "475b9cafd6217b6e272409a2acf438b5d5111af168c9d07181e595dadb0596e4",
+          "bytes": 7519
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+          "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+          "bytes": 16550
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-interface/export/mid-visceral-interface-registered.10d",
+          "sha256": "37d3a22c5f3dd9efdefbe07437b102b163695ff59e100e06b54bc6f0c82f1329",
+          "bytes": 287040
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-interface/export/mid-visceral-interface-registered.sdfb",
+          "sha256": "b0caa50414a48e91c77cdf20e56487492fd8d58b493d5b24ac9d6bcd7ef02d6f",
+          "bytes": 239680
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-interface/export/sections/mid-visceral-interface.json",
+          "sha256": "dcbf1416c7360e068ea6e9e348c8b3b11da8ebbd57b8b12dcac7c4d851a3ed0c",
+          "bytes": 1450
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-contents/export/mid-visceral-contents-registered.10d",
+          "sha256": "22363025bf7743b5c0c2ef70b0662b243d2ce4ca38bf8fd610df133cebb66c22",
+          "bytes": 326208
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-contents/export/mid-visceral-contents-registered.sdfb",
+          "sha256": "17b38429bdb101795f2170e53b7fcfd5ee5ba9985e358052a707b9bbee9d7801",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-contents/export/sections/mid-visceral-contents.json",
+          "sha256": "b19da1f8aad4f0e99674bd4d2a6418609a29acebb122f40416678bedf33fa300",
+          "bytes": 1473
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-populated/export/mid-visceral-populated-registered.10d",
+          "sha256": "a8b6f1ded665c149b357bbb3f2fa55d30401c10a8dd3964a7823f9b24a77dd20",
+          "bytes": 369216
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-populated/export/mid-visceral-populated-registered.sdfb",
+          "sha256": "2de033bbcf64fb0ceb823c0038171c9db955a5e0c8edc38f0431a6eeaa71d7f2",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-populated/export/sections/mid-visceral-populated.json",
+          "sha256": "5f631f12e628e4607a37fc6a7dcd83e108ba6927cdf3d4161bf271078f38af53",
+          "bytes": 1436
+        }
+      ],
+      "counterparts": []
+    },
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#bilateral-carotid-sheath-neurovascular-lumen": {
+      "side": "right",
+      "member": "outputs/sections/right-carotid-interface.json",
+      "sourceSha256": "a80dcf52fd7b198b426d96833252a6bdcfaebd2161e5ffae1edac4f51ced1697",
+      "genuineLumenTriangles": 868,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 4824,
+      "mode": "occupied-interface",
+      "intactPrimarySha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "intactTissueSection": "outputs/sections/right-carotid-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+      "intactTissueSourceSha256": "ef68eade48f9613acf72f8cc1a1b9be0adc172ff63b1930244d2e3718f0ef4dc",
+      "qualifiedIntactTissueTriangles": 1758,
+      "radialDepth": [
+        0.040603459312844384,
+        0.9591575488447954
+      ],
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-carotid-interface-metrology.json",
+        "sha256": "4faba5a96cdc43874846a5b7bdce812e1a5e1f1f4ce44978cb00459447b09b12",
+        "bytes": 6943
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-carotid-interface-metrology.json",
+        "sha256": "4faba5a96cdc43874846a5b7bdce812e1a5e1f1f4ce44978cb00459447b09b12",
+        "bytes": 6943
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-carotid-interface-metrology.json",
+        "sha256": "4faba5a96cdc43874846a5b7bdce812e1a5e1f1f4ce44978cb00459447b09b12",
+        "bytes": 6943
+      },
+      "nativeWallClearCropRoute": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+        "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+        "bytes": 16550
+      },
+      "sameCoordinateInterfaceProof": "The cavity centroids must fall inside the native interface and an odd parity of preserved tissue contours. Even-nested tracheal, oesophageal or vascular voids and residual clearance are excluded in the intact comparison.",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-carotid-interface-metrology.json",
+          "sha256": "4faba5a96cdc43874846a5b7bdce812e1a5e1f1f4ce44978cb00459447b09b12",
+          "bytes": 6943
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+          "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+          "bytes": 16550
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-interface/export/right-carotid-interface-registered.10d",
+          "sha256": "a80dcf52fd7b198b426d96833252a6bdcfaebd2161e5ffae1edac4f51ced1697",
+          "bytes": 296256
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-interface/export/right-carotid-interface-registered.sdfb",
+          "sha256": "1541bb64d2581523a2f17c8908fda4ef3e2c6119c86b55e3dc296d646511c3d0",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-interface/export/sections/right-carotid-interface.json",
+          "sha256": "105669ef08d011de236b0ac1d5731321143fa5732be22c7b41ead7c80ede93e2",
+          "bytes": 1444
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-contents/export/right-carotid-contents-registered.10d",
+          "sha256": "ef68eade48f9613acf72f8cc1a1b9be0adc172ff63b1930244d2e3718f0ef4dc",
+          "bytes": 313536
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-contents/export/right-carotid-contents-registered.sdfb",
+          "sha256": "ea113bb54e13fec05000c5964c680e4be18134311ae365146e154abfe32e03cf",
+          "bytes": 241984
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-contents/export/sections/right-carotid-contents.json",
+          "sha256": "1b704756cb3c24ac3d1c81ca19fc31605710019973107c7f64fb5abf5a81e48d",
+          "bytes": 1469
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-populated/export/right-carotid-populated-registered.10d",
+          "sha256": "31a4e49dafa07c74ffc501f23a9df035e38aa3e901e0da7969641f032ef78e5a",
+          "bytes": 363456
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-populated/export/right-carotid-populated-registered.sdfb",
+          "sha256": "19134d8172212f6318df9c1584efb44561bcb27df4fa1c597c72697e4dad9cb2",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-populated/export/sections/right-carotid-populated.json",
+          "sha256": "9b26cacafb1c68dcf9d70faab89903656e75f31664dfc0c1c2834a8f309cd2e1",
+          "bytes": 1435
+        }
+      ],
+      "counterparts": [
+        {
+          "side": "left",
+          "member": "outputs/sections/left-carotid-interface.json",
+          "sourceSha256": "3097209519647bed04873cda6d258d9ac95035f90a861e079d29acd92d498bc6",
+          "genuineLumenTriangles": 862,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 4826,
+          "mode": "occupied-interface",
+          "intactPrimarySha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+          "intactTissueSection": "outputs/sections/left-carotid-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "intactTissueSourceSha256": "7155236e05be92fc9c34c4599636200c4e93feca7c8925eba32c8f591cc78395",
+          "qualifiedIntactTissueTriangles": 1764,
+          "radialDepth": [
+            0.040586252658823416,
+            0.9591568918989257
+          ],
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-carotid-interface-metrology.json",
+            "sha256": "e0836a31b0d636f17b3014588bc3ce25c86dc782b4afbd2f5e6c4a6470c39929",
+            "bytes": 6941
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-carotid-interface-metrology.json",
+            "sha256": "e0836a31b0d636f17b3014588bc3ce25c86dc782b4afbd2f5e6c4a6470c39929",
+            "bytes": 6941
+          },
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-carotid-interface-metrology.json",
+            "sha256": "e0836a31b0d636f17b3014588bc3ce25c86dc782b4afbd2f5e6c4a6470c39929",
+            "bytes": 6941
+          },
+          "nativeWallClearCropRoute": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+            "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+            "bytes": 16550
+          },
+          "sameCoordinateInterfaceProof": "The cavity centroids must fall inside the native interface and an odd parity of preserved tissue contours. Even-nested tracheal, oesophageal or vascular voids and residual clearance are excluded in the intact comparison.",
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-carotid-interface-metrology.json",
+              "sha256": "e0836a31b0d636f17b3014588bc3ce25c86dc782b4afbd2f5e6c4a6470c39929",
+              "bytes": 6941
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+              "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+              "bytes": 16550
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-interface/export/left-carotid-interface-registered.10d",
+              "sha256": "3097209519647bed04873cda6d258d9ac95035f90a861e079d29acd92d498bc6",
+              "bytes": 296256
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-interface/export/left-carotid-interface-registered.sdfb",
+              "sha256": "ab1b61eb668dfd607a8a0f0136d04bf002499301f25502e96363b28d65322d98",
+              "bytes": 248896
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-interface/export/sections/left-carotid-interface.json",
+              "sha256": "62cd57de2ce95492f6533ebb560967ab677eec19111742bee44b0dd9b1abb20f",
+              "bytes": 1444
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-contents/export/left-carotid-contents-registered.10d",
+              "sha256": "7155236e05be92fc9c34c4599636200c4e93feca7c8925eba32c8f591cc78395",
+              "bytes": 313536
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-contents/export/left-carotid-contents-registered.sdfb",
+              "sha256": "ad5fd1034b8c67f4109818279b99798a84c21c32715f2023d7ca6a9ff73964f3",
+              "bytes": 241984
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-contents/export/sections/left-carotid-contents.json",
+              "sha256": "3191b58c8b0b8360bb4faad7e7710aa8f3e0f2ce6ccf2155c9afc59f3cc7c87f",
+              "bytes": 1469
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-populated/export/left-carotid-populated-registered.10d",
+              "sha256": "ee561fb62d576eb0403179665aa63ba7581ac7df3e20e3f93bb77d494b5a844f",
+              "bytes": 363456
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-populated/export/left-carotid-populated-registered.sdfb",
+              "sha256": "780e72d7ccf4d584356a92f49f032bb19afce1b50301be7e13a6aa70da74d92b",
+              "bytes": 248896
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-populated/export/sections/left-carotid-populated.json",
+              "sha256": "540fb57fc7a733d1bcd24f430ef3334ed43dd4ea439687543e73b60c4180ab79",
+              "bytes": 1435
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#interscalene-brachial-subclavian-cleft-lumen": {
+      "side": "right",
+      "member": "outputs/sections/right-interscalene-interface.json",
+      "sourceSha256": "fae5def8dec3ae9ac8bc88f15b5b872f64dca626050ba668ab1f3c0761453d19",
+      "genuineLumenTriangles": 496,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 3708,
+      "mode": "occupied-interface",
+      "intactPrimarySha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "intactTissueSection": "outputs/sections/right-interscalene-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+      "intactTissueSourceSha256": "30c28cd500366057e68873ed4a67c17d794c1e0e2044daadce62fc741aae4854",
+      "qualifiedIntactTissueTriangles": 1148,
+      "radialDepth": [
+        0.0622631438193837,
+        0.8262185491137493
+      ],
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-interscalene-interface-metrology.json",
+        "sha256": "df03966c7e1eb024cb5622a1069dc881d0008e573afc03c0e9a62ad60efc3d7b",
+        "bytes": 11174
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-interscalene-interface-metrology.json",
+        "sha256": "df03966c7e1eb024cb5622a1069dc881d0008e573afc03c0e9a62ad60efc3d7b",
+        "bytes": 11174
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-interscalene-interface-metrology.json",
+        "sha256": "df03966c7e1eb024cb5622a1069dc881d0008e573afc03c0e9a62ad60efc3d7b",
+        "bytes": 11174
+      },
+      "nativeWallClearCropRoute": {
+        "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+        "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+        "bytes": 16550
+      },
+      "sameCoordinateInterfaceProof": "The cavity centroids must fall inside the native interface and an odd parity of preserved tissue contours. Even-nested tracheal, oesophageal or vascular voids and residual clearance are excluded in the intact comparison.",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-interscalene-interface-metrology.json",
+          "sha256": "df03966c7e1eb024cb5622a1069dc881d0008e573afc03c0e9a62ad60efc3d7b",
+          "bytes": 11174
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+          "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+          "bytes": 16550
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/evidence-before-route-correction/right-interscalene-interface-metrology.json",
+          "sha256": "3b8fa690e9794ac55072290eb569213ee2e987399ade39071bd4724759d47245",
+          "bytes": 7719
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-interface/export/right-interscalene-interface-registered.10d",
+          "sha256": "fae5def8dec3ae9ac8bc88f15b5b872f64dca626050ba668ab1f3c0761453d19",
+          "bytes": 233856
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-interface/export/right-interscalene-interface-registered.sdfb",
+          "sha256": "e369c7fc0fda5424ab71d982dcb960d3454ec57f920150e8ae6ad7d3d617dcf9",
+          "bytes": 191296
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-interface/export/sections/right-interscalene-interface.json",
+          "sha256": "5c368f573ef8edc11ed89007fcf2420bbda6eeb925fff29ccbf56cecc89bbcae",
+          "bytes": 1448
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-contents/export/right-interscalene-contents-registered.10d",
+          "sha256": "30c28cd500366057e68873ed4a67c17d794c1e0e2044daadce62fc741aae4854",
+          "bytes": 221376
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-contents/export/right-interscalene-contents-registered.sdfb",
+          "sha256": "2e996922087bd4e7f0d162bf73e4c442867650cd02263d27f3db4a3e22818103",
+          "bytes": 155584
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-contents/export/sections/right-interscalene-contents.json",
+          "sha256": "ebed2ebf1a06e6c05a16f60ddc2f359c0759231c03c14c599e60ae1ac1d58132",
+          "bytes": 1469
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-populated/export/right-interscalene-populated-registered.10d",
+          "sha256": "c07b723f93a472f36d49eb602e1b14051ddcce178fc98b89b47867f97f7fb24f",
+          "bytes": 295296
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-populated/export/right-interscalene-populated-registered.sdfb",
+          "sha256": "e64d76a9c057a05778cc4bd2a983d661b61a254bdb3f8b436b5667788de1f88d",
+          "bytes": 191296
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-populated/export/sections/right-interscalene-populated.json",
+          "sha256": "d4a461f1548894d9d69b4be60b1d74ffd7963c4ed184e9727722be957935ac01",
+          "bytes": 1436
+        }
+      ],
+      "counterparts": [
+        {
+          "side": "left",
+          "member": "outputs/sections/left-interscalene-interface.json",
+          "sourceSha256": "2cc62c1e9b31de9598928755787cae2aa09ddae43c7157fc11151f258a209eae",
+          "genuineLumenTriangles": 498,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 3700,
+          "mode": "occupied-interface",
+          "intactPrimarySha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+          "intactTissueSection": "outputs/sections/left-interscalene-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "intactTissueSourceSha256": "132d86334434fa84975738ae7f08c62a1722c8e85d841173f646f2ae08cb01f5",
+          "qualifiedIntactTissueTriangles": 1150,
+          "radialDepth": [
+            0.062267302148498876,
+            0.8260395164673179
+          ],
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-interscalene-interface-metrology.json",
+            "sha256": "a4136297f8cca30134ae852ae6fa5cf2fc955a4dc71fea936e6c4f1695f33e37",
+            "bytes": 7860
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-interscalene-interface-metrology.json",
+            "sha256": "a4136297f8cca30134ae852ae6fa5cf2fc955a4dc71fea936e6c4f1695f33e37",
+            "bytes": 7860
+          },
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-interscalene-interface-metrology.json",
+            "sha256": "a4136297f8cca30134ae852ae6fa5cf2fc955a4dc71fea936e6c4f1695f33e37",
+            "bytes": 7860
+          },
+          "nativeWallClearCropRoute": {
+            "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+            "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+            "bytes": 16550
+          },
+          "sameCoordinateInterfaceProof": "The cavity centroids must fall inside the native interface and an odd parity of preserved tissue contours. Even-nested tracheal, oesophageal or vascular voids and residual clearance are excluded in the intact comparison.",
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-interscalene-interface-metrology.json",
+              "sha256": "a4136297f8cca30134ae852ae6fa5cf2fc955a4dc71fea936e6c4f1695f33e37",
+              "bytes": 7860
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+              "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+              "bytes": 16550
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-interface/export/left-interscalene-interface-registered.10d",
+              "sha256": "2cc62c1e9b31de9598928755787cae2aa09ddae43c7157fc11151f258a209eae",
+              "bytes": 233856
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-interface/export/left-interscalene-interface-registered.sdfb",
+              "sha256": "a526c6f5e4a214aef6e217f4a7fcd88633947e90e8ebf39b32a6706890a25e74",
+              "bytes": 191296
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-interface/export/sections/left-interscalene-interface.json",
+              "sha256": "588e449f696f016fb9a68a02ae7d5dd77af77c286da30186b1123b415dbd0bd0",
+              "bytes": 1445
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-contents/export/left-interscalene-contents-registered.10d",
+              "sha256": "132d86334434fa84975738ae7f08c62a1722c8e85d841173f646f2ae08cb01f5",
+              "bytes": 221376
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-contents/export/left-interscalene-contents-registered.sdfb",
+              "sha256": "8def3099c171b4c5b02ad8009f24b03f30e8c63618328e12caf7f7cdcb5fc759",
+              "bytes": 155584
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-contents/export/sections/left-interscalene-contents.json",
+              "sha256": "aec9bc63b2856527e54d12165c9274825654fc1c661dfe2e27d71495c91fdb2b",
+              "bytes": 1466
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-populated/export/left-interscalene-populated-registered.10d",
+              "sha256": "bdae0d2d0c604f9c3d4760d9b9c07df477f43eb6b34f972695de0e31119e4aa7",
+              "bytes": 295296
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-populated/export/left-interscalene-populated-registered.sdfb",
+              "sha256": "6d5422c57f5c61717e4eb47fbdc001db46109d13cd6bed0ac92faf6528760bb0",
+              "bytes": 191296
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-populated/export/sections/left-interscalene-populated.json",
+              "sha256": "076d35091ac04cc83b67780977026ddf300c6c407738fc9941c00c4b411052a0",
+              "bytes": 1435
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "axial-cervical-fascial-compartments-carotid-sheath": {
+      "member": "outputs/sections/axial-cervical-fascial-compartments-carotid-sheath.json",
+      "reason": "Exact whole-model comparison with neutral region labels; measured focus is in the source-bound registered sections."
+    },
+    "coronal-mastication-pterygoid-scalene": {
+      "member": "outputs/sections/coronal-mastication-pterygoid-scalene.json",
+      "reason": "Exact whole-model comparison with neutral region labels; measured focus is in the source-bound registered sections."
+    },
+    "midsagittal-oral-hyoid-prevertebral": {
+      "member": "outputs/sections/midsagittal-oral-hyoid-prevertebral.json",
+      "reason": "Exact whole-model comparison with neutral region labels; measured focus is in the source-bound registered sections."
+    }
+  },
+  "sections": {
+    "axial-cervical-fascial-compartments-carotid-sheath": {
+      "member": "outputs/sections/axial-cervical-fascial-compartments-carotid-sheath.json",
+      "sourceMember": "outputs/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.10d",
+      "sourceSha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.008
+      ],
+      "wallTriangles": 2276,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 114504,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 114504,
+          "index_count": 6828,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        }
+      ]
+    },
+    "coronal-mastication-pterygoid-scalene": {
+      "member": "outputs/sections/coronal-mastication-pterygoid-scalene.json",
+      "sourceMember": "outputs/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.10d",
+      "sourceSha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.011
+      ],
+      "wallTriangles": 3660,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 148023,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 148023,
+          "index_count": 10980,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-carotid-contents": {
+      "member": "outputs/sections/left-carotid-contents.json",
+      "sourceMember": "outputs/left-carotid-contents-registered.10d",
+      "sourceSha256": "7155236e05be92fc9c34c4599636200c4e93feca7c8925eba32c8f591cc78395",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 1764,
+      "lumenTriangles": 1756,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 65391,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 65391,
+          "index_count": 5292,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 70683,
+          "index_count": 5268,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-carotid-interface": {
+      "member": "outputs/sections/left-carotid-interface.json",
+      "sourceMember": "outputs/left-carotid-interface-registered.10d",
+      "sourceSha256": "3097209519647bed04873cda6d258d9ac95035f90a861e079d29acd92d498bc6",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 1864,
+      "lumenTriangles": 5688,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 68898,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 68898,
+          "index_count": 5592,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 74490,
+          "index_count": 17064,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#bilateral-carotid-sheath-neurovascular-lumen",
+          "semantic_id_hex": "0c9a11b8d38fe0d6",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-carotid-populated": {
+      "member": "outputs/sections/left-carotid-populated.json",
+      "sourceMember": "outputs/left-carotid-populated-registered.10d",
+      "sourceSha256": "ee561fb62d576eb0403179665aa63ba7581ac7df3e20e3f93bb77d494b5a844f",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 3278,
+      "lumenTriangles": 5376,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 114504,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 114504,
+          "index_count": 9834,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 124338,
+          "index_count": 16128,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-interscalene-contents": {
+      "member": "outputs/sections/left-interscalene-contents.json",
+      "sourceMember": "outputs/left-interscalene-contents-registered.10d",
+      "sourceSha256": "132d86334434fa84975738ae7f08c62a1722c8e85d841173f646f2ae08cb01f5",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0603
+      ],
+      "wallTriangles": 1150,
+      "lumenTriangles": 322,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 52782,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 52782,
+          "index_count": 3450,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 56232,
+          "index_count": 966,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-interscalene-interface": {
+      "member": "outputs/sections/left-interscalene-interface.json",
+      "sourceMember": "outputs/left-interscalene-interface-registered.10d",
+      "sourceSha256": "2cc62c1e9b31de9598928755787cae2aa09ddae43c7157fc11151f258a209eae",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0603
+      ],
+      "wallTriangles": 1912,
+      "lumenTriangles": 4198,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 96297,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 96297,
+          "index_count": 5736,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 102033,
+          "index_count": 12594,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#interscalene-brachial-subclavian-cleft-lumen",
+          "semantic_id_hex": "0e5e415e673a8bd2",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-interscalene-populated": {
+      "member": "outputs/sections/left-interscalene-populated.json",
+      "sourceMember": "outputs/left-interscalene-populated-registered.10d",
+      "sourceSha256": "bdae0d2d0c604f9c3d4760d9b9c07df477f43eb6b34f972695de0e31119e4aa7",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0603
+      ],
+      "wallTriangles": 2602,
+      "lumenTriangles": 3960,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 120546,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 120546,
+          "index_count": 7806,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 128352,
+          "index_count": 11880,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "mid-visceral-contents": {
+      "member": "outputs/sections/mid-visceral-contents.json",
+      "sourceMember": "outputs/mid-visceral-contents-registered.10d",
+      "sourceSha256": "22363025bf7743b5c0c2ef70b0662b243d2ce4ca38bf8fd610df133cebb66c22",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 3932,
+      "lumenTriangles": 2550,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 106386,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 106386,
+          "index_count": 11796,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 118182,
+          "index_count": 7650,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "mid-visceral-interface": {
+      "member": "outputs/sections/mid-visceral-interface.json",
+      "sourceMember": "outputs/mid-visceral-interface-registered.10d",
+      "sourceSha256": "37d3a22c5f3dd9efdefbe07437b102b163695ff59e100e06b54bc6f0c82f1329",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 2556,
+      "lumenTriangles": 10078,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 112620,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 112620,
+          "index_count": 7668,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 120288,
+          "index_count": 30234,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#pretracheal-visceral-fascial-compartment-lumen",
+          "semantic_id_hex": "06cd0c925431882a",
+          "surface_region": 2
+        }
+      ]
+    },
+    "mid-visceral-populated": {
+      "member": "outputs/sections/mid-visceral-populated.json",
+      "sourceMember": "outputs/mid-visceral-populated-registered.10d",
+      "sourceSha256": "a8b6f1ded665c149b357bbb3f2fa55d30401c10a8dd3964a7823f9b24a77dd20",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 5020,
+      "lumenTriangles": 8994,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 180711,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 180711,
+          "index_count": 15060,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 195771,
+          "index_count": 26982,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "midsagittal-oral-hyoid-prevertebral": {
+      "member": "outputs/sections/midsagittal-oral-hyoid-prevertebral.json",
+      "sourceMember": "outputs/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.10d",
+      "sourceSha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wallTriangles": 2802,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 186537,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 186537,
+          "index_count": 8406,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-carotid-contents": {
+      "member": "outputs/sections/right-carotid-contents.json",
+      "sourceMember": "outputs/right-carotid-contents-registered.10d",
+      "sourceSha256": "ef68eade48f9613acf72f8cc1a1b9be0adc172ff63b1930244d2e3718f0ef4dc",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 1758,
+      "lumenTriangles": 1758,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 62415,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 62415,
+          "index_count": 5274,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 67689,
+          "index_count": 5274,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-carotid-interface": {
+      "member": "outputs/sections/right-carotid-interface.json",
+      "sourceMember": "outputs/right-carotid-interface-registered.10d",
+      "sourceSha256": "a80dcf52fd7b198b426d96833252a6bdcfaebd2161e5ffae1edac4f51ced1697",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 1852,
+      "lumenTriangles": 5692,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 69189,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 69189,
+          "index_count": 5556,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 74745,
+          "index_count": 17076,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#bilateral-carotid-sheath-neurovascular-lumen",
+          "semantic_id_hex": "0c9a11b8d38fe0d6",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-carotid-populated": {
+      "member": "outputs/sections/right-carotid-populated.json",
+      "sourceMember": "outputs/right-carotid-populated-registered.10d",
+      "sourceSha256": "31a4e49dafa07c74ffc501f23a9df035e38aa3e901e0da7969641f032ef78e5a",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0102
+      ],
+      "wallTriangles": 3292,
+      "lumenTriangles": 5360,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 112203,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 112203,
+          "index_count": 9876,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 122079,
+          "index_count": 16080,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-interscalene-contents": {
+      "member": "outputs/sections/right-interscalene-contents.json",
+      "sourceMember": "outputs/right-interscalene-contents-registered.10d",
+      "sourceSha256": "30c28cd500366057e68873ed4a67c17d794c1e0e2044daadce62fc741aae4854",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        -0.0603
+      ],
+      "wallTriangles": 1148,
+      "lumenTriangles": 338,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 68610,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 68610,
+          "index_count": 3444,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#preserved-visceral-and-neurovascular-tissues",
+          "semantic_id_hex": "006c6cb65d1a5d64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 72054,
+          "index_count": 1014,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-interscalene-interface": {
+      "member": "outputs/sections/right-interscalene-interface.json",
+      "sourceMember": "outputs/right-interscalene-interface-registered.10d",
+      "sourceSha256": "fae5def8dec3ae9ac8bc88f15b5b872f64dca626050ba668ab1f3c0761453d19",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        -0.0603
+      ],
+      "wallTriangles": 1908,
+      "lumenTriangles": 4204,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 112401,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 112401,
+          "index_count": 5724,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 118125,
+          "index_count": 12612,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#interscalene-brachial-subclavian-cleft-lumen",
+          "semantic_id_hex": "0e5e415e673a8bd2",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-interscalene-populated": {
+      "member": "outputs/sections/right-interscalene-populated.json",
+      "sourceMember": "outputs/right-interscalene-populated-registered.10d",
+      "sourceSha256": "c07b723f93a472f36d49eb602e1b14051ddcce178fc98b89b47867f97f7fb24f",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        -0.0603
+      ],
+      "wallTriangles": 2564,
+      "lumenTriangles": 4040,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 140928,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 140928,
+          "index_count": 7692,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#muscle-and-fascial-tissue",
+          "semantic_id_hex": "044e3b4ddea961cf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 148620,
+          "index_count": 12120,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0753bbc39457771c",
+          "surface_region": 2
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/selection.json",
+      "sha256": "dff1bd7eff137cc4c862858c37d0000d54187fc404c5530ccd71019acf86c716",
+      "bytes": 8646
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/strict/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.hmc",
+      "sha256": "c2c69d2fc06c87205c5edb2f6c4820dd2687bb1203d1660fc074e9683b702e00",
+      "bytes": 28076642
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.10d",
+      "sha256": "6b7489ec45f6d112f03b978c7d0a39b8bc1c2aa8e32ac0a27b36d400c42cf128",
+      "bytes": 1955136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.sdfb",
+      "sha256": "6e62ab05e98bb432f2a1755c4d4838710b970e8d4d49d64a747bb2f35c41a37e",
+      "bytes": 345664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.hmc",
+      "sha256": "c2c69d2fc06c87205c5edb2f6c4820dd2687bb1203d1660fc074e9683b702e00",
+      "bytes": 28076642
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.q42",
+      "sha256": "dba26d52122d5f2211f560bd7264d6d97c05b238d10a403bc10693b551fc81e5",
+      "bytes": 38730
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/element.q42",
+      "sha256": "49c3a568fa845e916bfd4b33916e6b2dc4134909fc1121c52af938a0f51b194b",
+      "bytes": 38730
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "4207ae6e05bed84b683a35425b0868139467311c87029d150111219ae738ab29",
+      "bytes": 535262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "e8ff628732166843f31a765fff8e5f0e368727c3892294f974a277e3878031c7",
+      "bytes": 385880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "6475daae1dc8cb424ab76f096d86e8e245a277aab88ffc821ac4091ebb2fe73b",
+      "bytes": 588517
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/geometry-qualification.json",
+      "sha256": "fc7228493f42304fee4eb27cc5b21c914ed0d25c48809b264a53a449bfb728fc",
+      "bytes": 94191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/target-and-plane-qualification.json",
+      "sha256": "13b1832252602bcd61723c8210bc4d36b4328978265d8fad302b626603e75ae1",
+      "bytes": 63617
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/historic-lineage.json",
+      "sha256": "b327960bcb863816055fcb0caa43bddcd375aba478218e25eb72a66de6c72c24",
+      "bytes": 2440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/model-validation.json",
+      "sha256": "6c3dbcf8fbfda1cfd6e86238bc568bf216593b7bb580d74a108331ce6347ea7f",
+      "bytes": 7773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/parameter-ledger.json",
+      "sha256": "b6c51e9a890f3fe16199885057e3f213d4d60debe557c7f4938862b3dba038b7",
+      "bytes": 4712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/semantic-parity.json",
+      "sha256": "8bffaa54ec15f97051084e028d377de5547d5e289245ff2e9990f9aa01a7b670",
+      "bytes": 98323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/source-register.json",
+      "sha256": "3297f23c81b7050eb43e14021798bb77ae57c745550d5af19c1a1ed74b59394e",
+      "bytes": 9406
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/hmc-member-evidence.json",
+      "sha256": "824d5eb4c3cb5d533ae6114bb165811bb1237963b80d2032c222ec8483db9ce3",
+      "bytes": 12135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/verify-native.json",
+      "sha256": "9949fc5b7d6fd5efccc2cc690387988706e14d2fac58c7e934e981b4882f6ef4",
+      "bytes": 12135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/preview/review-receipt.json",
+      "sha256": "17f6d4c67c6181bb65e4d5a5a138bca36dc1778f10c7b7473acad5d35b5f1d78",
+      "bytes": 4024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-carotid-interface-metrology.json",
+      "sha256": "e0836a31b0d636f17b3014588bc3ce25c86dc782b4afbd2f5e6c4a6470c39929",
+      "bytes": 6941
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/left-interscalene-interface-metrology.json",
+      "sha256": "a4136297f8cca30134ae852ae6fa5cf2fc955a4dc71fea936e6c4f1695f33e37",
+      "bytes": 7860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/mid-visceral-interface-metrology.json",
+      "sha256": "475b9cafd6217b6e272409a2acf438b5d5111af168c9d07181e595dadb0596e4",
+      "bytes": 7519
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-carotid-interface-metrology.json",
+      "sha256": "4faba5a96cdc43874846a5b7bdce812e1a5e1f1f4ce44978cb00459447b09b12",
+      "bytes": 6943
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/review/right-interscalene-interface-metrology.json",
+      "sha256": "df03966c7e1eb024cb5622a1069dc881d0008e573afc03c0e9a62ad60efc3d7b",
+      "bytes": 11174
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/supervisor/independent-native-external-crop-routes.json",
+      "sha256": "6885679f65b2581caf3292547908ad23f9b15dac0935f044e17d5b5cf6afff43",
+      "bytes": 16550
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-interface/export/mid-visceral-interface-registered.10d",
+      "sha256": "37d3a22c5f3dd9efdefbe07437b102b163695ff59e100e06b54bc6f0c82f1329",
+      "bytes": 287040
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-interface/export/mid-visceral-interface-registered.sdfb",
+      "sha256": "b0caa50414a48e91c77cdf20e56487492fd8d58b493d5b24ac9d6bcd7ef02d6f",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-interface/export/sections/mid-visceral-interface.json",
+      "sha256": "dcbf1416c7360e068ea6e9e348c8b3b11da8ebbd57b8b12dcac7c4d851a3ed0c",
+      "bytes": 1450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-contents/export/mid-visceral-contents-registered.10d",
+      "sha256": "22363025bf7743b5c0c2ef70b0662b243d2ce4ca38bf8fd610df133cebb66c22",
+      "bytes": 326208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-contents/export/mid-visceral-contents-registered.sdfb",
+      "sha256": "17b38429bdb101795f2170e53b7fcfd5ee5ba9985e358052a707b9bbee9d7801",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-contents/export/sections/mid-visceral-contents.json",
+      "sha256": "b19da1f8aad4f0e99674bd4d2a6418609a29acebb122f40416678bedf33fa300",
+      "bytes": 1473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-populated/export/mid-visceral-populated-registered.10d",
+      "sha256": "a8b6f1ded665c149b357bbb3f2fa55d30401c10a8dd3964a7823f9b24a77dd20",
+      "bytes": 369216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-populated/export/mid-visceral-populated-registered.sdfb",
+      "sha256": "2de033bbcf64fb0ceb823c0038171c9db955a5e0c8edc38f0431a6eeaa71d7f2",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-mid-visceral-populated/export/sections/mid-visceral-populated.json",
+      "sha256": "5f631f12e628e4607a37fc6a7dcd83e108ba6927cdf3d4161bf271078f38af53",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-interface/export/right-carotid-interface-registered.10d",
+      "sha256": "a80dcf52fd7b198b426d96833252a6bdcfaebd2161e5ffae1edac4f51ced1697",
+      "bytes": 296256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-interface/export/right-carotid-interface-registered.sdfb",
+      "sha256": "1541bb64d2581523a2f17c8908fda4ef3e2c6119c86b55e3dc296d646511c3d0",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-interface/export/sections/right-carotid-interface.json",
+      "sha256": "105669ef08d011de236b0ac1d5731321143fa5732be22c7b41ead7c80ede93e2",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-contents/export/right-carotid-contents-registered.10d",
+      "sha256": "ef68eade48f9613acf72f8cc1a1b9be0adc172ff63b1930244d2e3718f0ef4dc",
+      "bytes": 313536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-contents/export/right-carotid-contents-registered.sdfb",
+      "sha256": "ea113bb54e13fec05000c5964c680e4be18134311ae365146e154abfe32e03cf",
+      "bytes": 241984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-contents/export/sections/right-carotid-contents.json",
+      "sha256": "1b704756cb3c24ac3d1c81ca19fc31605710019973107c7f64fb5abf5a81e48d",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-populated/export/right-carotid-populated-registered.10d",
+      "sha256": "31a4e49dafa07c74ffc501f23a9df035e38aa3e901e0da7969641f032ef78e5a",
+      "bytes": 363456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-populated/export/right-carotid-populated-registered.sdfb",
+      "sha256": "19134d8172212f6318df9c1584efb44561bcb27df4fa1c597c72697e4dad9cb2",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-carotid-populated/export/sections/right-carotid-populated.json",
+      "sha256": "9b26cacafb1c68dcf9d70faab89903656e75f31664dfc0c1c2834a8f309cd2e1",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-interface/export/left-carotid-interface-registered.10d",
+      "sha256": "3097209519647bed04873cda6d258d9ac95035f90a861e079d29acd92d498bc6",
+      "bytes": 296256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-interface/export/left-carotid-interface-registered.sdfb",
+      "sha256": "ab1b61eb668dfd607a8a0f0136d04bf002499301f25502e96363b28d65322d98",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-interface/export/sections/left-carotid-interface.json",
+      "sha256": "62cd57de2ce95492f6533ebb560967ab677eec19111742bee44b0dd9b1abb20f",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-contents/export/left-carotid-contents-registered.10d",
+      "sha256": "7155236e05be92fc9c34c4599636200c4e93feca7c8925eba32c8f591cc78395",
+      "bytes": 313536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-contents/export/left-carotid-contents-registered.sdfb",
+      "sha256": "ad5fd1034b8c67f4109818279b99798a84c21c32715f2023d7ca6a9ff73964f3",
+      "bytes": 241984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-contents/export/sections/left-carotid-contents.json",
+      "sha256": "3191b58c8b0b8360bb4faad7e7710aa8f3e0f2ce6ccf2155c9afc59f3cc7c87f",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-populated/export/left-carotid-populated-registered.10d",
+      "sha256": "ee561fb62d576eb0403179665aa63ba7581ac7df3e20e3f93bb77d494b5a844f",
+      "bytes": 363456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-populated/export/left-carotid-populated-registered.sdfb",
+      "sha256": "780e72d7ccf4d584356a92f49f032bb19afce1b50301be7e13a6aa70da74d92b",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-carotid-populated/export/sections/left-carotid-populated.json",
+      "sha256": "540fb57fc7a733d1bcd24f430ef3334ed43dd4ea439687543e73b60c4180ab79",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/evidence-before-route-correction/right-interscalene-interface-metrology.json",
+      "sha256": "3b8fa690e9794ac55072290eb569213ee2e987399ade39071bd4724759d47245",
+      "bytes": 7719
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-interface/export/right-interscalene-interface-registered.10d",
+      "sha256": "fae5def8dec3ae9ac8bc88f15b5b872f64dca626050ba668ab1f3c0761453d19",
+      "bytes": 233856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-interface/export/right-interscalene-interface-registered.sdfb",
+      "sha256": "e369c7fc0fda5424ab71d982dcb960d3454ec57f920150e8ae6ad7d3d617dcf9",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-interface/export/sections/right-interscalene-interface.json",
+      "sha256": "5c368f573ef8edc11ed89007fcf2420bbda6eeb925fff29ccbf56cecc89bbcae",
+      "bytes": 1448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-contents/export/right-interscalene-contents-registered.10d",
+      "sha256": "30c28cd500366057e68873ed4a67c17d794c1e0e2044daadce62fc741aae4854",
+      "bytes": 221376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-contents/export/right-interscalene-contents-registered.sdfb",
+      "sha256": "2e996922087bd4e7f0d162bf73e4c442867650cd02263d27f3db4a3e22818103",
+      "bytes": 155584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-contents/export/sections/right-interscalene-contents.json",
+      "sha256": "ebed2ebf1a06e6c05a16f60ddc2f359c0759231c03c14c599e60ae1ac1d58132",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-populated/export/right-interscalene-populated-registered.10d",
+      "sha256": "c07b723f93a472f36d49eb602e1b14051ddcce178fc98b89b47867f97f7fb24f",
+      "bytes": 295296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-populated/export/right-interscalene-populated-registered.sdfb",
+      "sha256": "e64d76a9c057a05778cc4bd2a983d661b61a254bdb3f8b436b5667788de1f88d",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-right-interscalene-populated/export/sections/right-interscalene-populated.json",
+      "sha256": "d4a461f1548894d9d69b4be60b1d74ffd7963c4ed184e9727722be957935ac01",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-interface/export/left-interscalene-interface-registered.10d",
+      "sha256": "2cc62c1e9b31de9598928755787cae2aa09ddae43c7157fc11151f258a209eae",
+      "bytes": 233856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-interface/export/left-interscalene-interface-registered.sdfb",
+      "sha256": "a526c6f5e4a214aef6e217f4a7fcd88633947e90e8ebf39b32a6706890a25e74",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-interface/export/sections/left-interscalene-interface.json",
+      "sha256": "588e449f696f016fb9a68a02ae7d5dd77af77c286da30186b1123b415dbd0bd0",
+      "bytes": 1445
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-contents/export/left-interscalene-contents-registered.10d",
+      "sha256": "132d86334434fa84975738ae7f08c62a1722c8e85d841173f646f2ae08cb01f5",
+      "bytes": 221376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-contents/export/left-interscalene-contents-registered.sdfb",
+      "sha256": "8def3099c171b4c5b02ad8009f24b03f30e8c63618328e12caf7f7cdcb5fc759",
+      "bytes": 155584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-contents/export/sections/left-interscalene-contents.json",
+      "sha256": "aec9bc63b2856527e54d12165c9274825654fc1c661dfe2e27d71495c91fdb2b",
+      "bytes": 1466
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-populated/export/left-interscalene-populated-registered.10d",
+      "sha256": "bdae0d2d0c604f9c3d4760d9b9c07df477f43eb6b34f972695de0e31119e4aa7",
+      "bytes": 295296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-populated/export/left-interscalene-populated-registered.sdfb",
+      "sha256": "6d5422c57f5c61717e4eb47fbdc001db46109d13cd6bed0ac92faf6528760bb0",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/field-left-interscalene-populated/export/sections/left-interscalene-populated.json",
+      "sha256": "076d35091ac04cc83b67780977026ddf300c6c407738fc9941c00c4b411052a0",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/handoff.py",
+      "sha256": "0443f881950168c1f3c4518f65d82e5cd16280052ed2df62d2e85f89d39ed64f",
+      "bytes": 13600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/source.vibe",
+      "sha256": "d3acbceffcec8799c990383cc4ee72139bf86b93db651dffd0907b613c8290c3",
+      "bytes": 1094860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/repack.vibe",
+      "sha256": "18ed887c600cabef84cceeb0a6f344f244a0c5fdaff0ad1f200f257e1b283ce6",
+      "bytes": 7777
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/geometry/export/whole.10d",
+      "sha256": "c6726d2736891d1561766f6fed30ff975ea3bd8bca54d1d6f6952b6c6bd4456c",
+      "bytes": 1515648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/native-i/whole-geometric-screen.json",
+      "sha256": "cbdbc5be3d8829c4ac86e6f5893b6cabd96a9e8f2cada9901f1f8e1f90e40243",
+      "bytes": 859
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/element.n3",
+      "sha256": "f6fcedd0948e3d061f66c0ebf654d2eb3942f993eaddf129cb9ec849d9841c06",
+      "bytes": 111630
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/element.q42",
+      "sha256": "49c3a568fa845e916bfd4b33916e6b2dc4134909fc1121c52af938a0f51b194b",
+      "bytes": 38730
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/element.shacl.ttl",
+      "sha256": "6d0504186659bc9637f88612801b0bc4abbfd0ec2001f61c51df45047a898c48",
+      "bytes": 753
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/element.shex",
+      "sha256": "f7a11acf23ba078ca522275d55769fda378c9cd2770bf365eea765a38c683651",
+      "bytes": 288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2.q42",
+      "sha256": "dba26d52122d5f2211f560bd7264d6d97c05b238d10a403bc10693b551fc81e5",
+      "bytes": 38730
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-carotid-contents-registered.10d",
+      "sha256": "7155236e05be92fc9c34c4599636200c4e93feca7c8925eba32c8f591cc78395",
+      "bytes": 313536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-carotid-contents-registered.sdfb",
+      "sha256": "ad5fd1034b8c67f4109818279b99798a84c21c32715f2023d7ca6a9ff73964f3",
+      "bytes": 241984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-carotid-interface-registered.10d",
+      "sha256": "3097209519647bed04873cda6d258d9ac95035f90a861e079d29acd92d498bc6",
+      "bytes": 296256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-carotid-interface-registered.sdfb",
+      "sha256": "ab1b61eb668dfd607a8a0f0136d04bf002499301f25502e96363b28d65322d98",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-carotid-populated-registered.10d",
+      "sha256": "ee561fb62d576eb0403179665aa63ba7581ac7df3e20e3f93bb77d494b5a844f",
+      "bytes": 363456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-carotid-populated-registered.sdfb",
+      "sha256": "780e72d7ccf4d584356a92f49f032bb19afce1b50301be7e13a6aa70da74d92b",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-interscalene-contents-registered.10d",
+      "sha256": "132d86334434fa84975738ae7f08c62a1722c8e85d841173f646f2ae08cb01f5",
+      "bytes": 221376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-interscalene-contents-registered.sdfb",
+      "sha256": "8def3099c171b4c5b02ad8009f24b03f30e8c63618328e12caf7f7cdcb5fc759",
+      "bytes": 155584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-interscalene-interface-registered.10d",
+      "sha256": "2cc62c1e9b31de9598928755787cae2aa09ddae43c7157fc11151f258a209eae",
+      "bytes": 233856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-interscalene-interface-registered.sdfb",
+      "sha256": "a526c6f5e4a214aef6e217f4a7fcd88633947e90e8ebf39b32a6706890a25e74",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-interscalene-populated-registered.10d",
+      "sha256": "bdae0d2d0c604f9c3d4760d9b9c07df477f43eb6b34f972695de0e31119e4aa7",
+      "bytes": 295296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/left-interscalene-populated-registered.sdfb",
+      "sha256": "6d5422c57f5c61717e4eb47fbdc001db46109d13cd6bed0ac92faf6528760bb0",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "b579fb4208ea33868866711f094e5c3a54b670ccbfff3bd137265ea2e02e3da5",
+      "bytes": 1230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/mid-visceral-contents-registered.10d",
+      "sha256": "22363025bf7743b5c0c2ef70b0662b243d2ce4ca38bf8fd610df133cebb66c22",
+      "bytes": 326208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/mid-visceral-contents-registered.sdfb",
+      "sha256": "17b38429bdb101795f2170e53b7fcfd5ee5ba9985e358052a707b9bbee9d7801",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/mid-visceral-interface-registered.10d",
+      "sha256": "37d3a22c5f3dd9efdefbe07437b102b163695ff59e100e06b54bc6f0c82f1329",
+      "bytes": 287040
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/mid-visceral-interface-registered.sdfb",
+      "sha256": "b0caa50414a48e91c77cdf20e56487492fd8d58b493d5b24ac9d6bcd7ef02d6f",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/mid-visceral-populated-registered.10d",
+      "sha256": "a8b6f1ded665c149b357bbb3f2fa55d30401c10a8dd3964a7823f9b24a77dd20",
+      "bytes": 369216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/mid-visceral-populated-registered.sdfb",
+      "sha256": "2de033bbcf64fb0ceb823c0038171c9db955a5e0c8edc38f0431a6eeaa71d7f2",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/partonomy-rules.n3",
+      "sha256": "ed3b05d54828088320e9ee93757122ec8856b93592e543c52e449f521b7cb802",
+      "bytes": 387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-carotid-contents-registered.10d",
+      "sha256": "ef68eade48f9613acf72f8cc1a1b9be0adc172ff63b1930244d2e3718f0ef4dc",
+      "bytes": 313536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-carotid-contents-registered.sdfb",
+      "sha256": "ea113bb54e13fec05000c5964c680e4be18134311ae365146e154abfe32e03cf",
+      "bytes": 241984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-carotid-interface-registered.10d",
+      "sha256": "a80dcf52fd7b198b426d96833252a6bdcfaebd2161e5ffae1edac4f51ced1697",
+      "bytes": 296256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-carotid-interface-registered.sdfb",
+      "sha256": "1541bb64d2581523a2f17c8908fda4ef3e2c6119c86b55e3dc296d646511c3d0",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-carotid-populated-registered.10d",
+      "sha256": "31a4e49dafa07c74ffc501f23a9df035e38aa3e901e0da7969641f032ef78e5a",
+      "bytes": 363456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-carotid-populated-registered.sdfb",
+      "sha256": "19134d8172212f6318df9c1584efb44561bcb27df4fa1c597c72697e4dad9cb2",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-interscalene-contents-registered.10d",
+      "sha256": "30c28cd500366057e68873ed4a67c17d794c1e0e2044daadce62fc741aae4854",
+      "bytes": 221376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-interscalene-contents-registered.sdfb",
+      "sha256": "2e996922087bd4e7f0d162bf73e4c442867650cd02263d27f3db4a3e22818103",
+      "bytes": 155584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-interscalene-interface-registered.10d",
+      "sha256": "fae5def8dec3ae9ac8bc88f15b5b872f64dca626050ba668ab1f3c0761453d19",
+      "bytes": 233856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-interscalene-interface-registered.sdfb",
+      "sha256": "e369c7fc0fda5424ab71d982dcb960d3454ec57f920150e8ae6ad7d3d617dcf9",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-interscalene-populated-registered.10d",
+      "sha256": "c07b723f93a472f36d49eb602e1b14051ddcce178fc98b89b47867f97f7fb24f",
+      "bytes": 295296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/right-interscalene-populated-registered.sdfb",
+      "sha256": "e64d76a9c057a05778cc4bd2a983d661b61a254bdb3f8b436b5667788de1f88d",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/semantic-parity.json",
+      "sha256": "8bffaa54ec15f97051084e028d377de5547d5e289245ff2e9990f9aa01a7b670",
+      "bytes": 98323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/source-register.json",
+      "sha256": "3297f23c81b7050eb43e14021798bb77ae57c745550d5af19c1a1ed74b59394e",
+      "bytes": 9406
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/species.md",
+      "sha256": "0244037878939ea198b63bde0495102ba7f798d3030c0a2802bb0e2e70d06edf",
+      "bytes": 1541
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/left-anterior-scalene.10d",
+      "sha256": "56077443e92e9bc91f5f4c5bafd67144e9a0da8f41eb1de2560c467f50e3916c",
+      "bytes": 10176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/left-first-rib.10d",
+      "sha256": "d8ff58b3a7f22201a0f899331608c6d82b7d0fde5edce75e01f7ea1065c96f72",
+      "bytes": 10240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/left-middle-scalene.10d",
+      "sha256": "5001f4017b3f8cf03dfa3ebac9a1e98b8a1fc7b29d84c53c24dd584723b98145",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/left-posterior-scalene.10d",
+      "sha256": "61c37c9cf668c59cfc2d1a137d8274da0c41827e9b38e3adb47088ce9c5fc540",
+      "bytes": 5312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/left-second-rib.10d",
+      "sha256": "2dbf72bafda526bf0a261f32ddea2680a48df7fc4bcb773ed4c41504e145fa92",
+      "bytes": 6080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/left-subclavian-vein.10d",
+      "sha256": "452cf7b2761910a7c3556022e1461a98bb683ec6bf49cbbe4b13035f91d1680b",
+      "bytes": 22400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/right-anterior-scalene.10d",
+      "sha256": "044f582d8ef32d4871afa931c3c4cd3b570df339e3e8d0c19b6b3a8f9a8c5d9f",
+      "bytes": 9920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/right-first-rib.10d",
+      "sha256": "40ea48929dcc56bcf1b4c3ac2c5681a6aed9ec78644dafa8e8c7c8580cb9d08a",
+      "bytes": 10240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/right-middle-scalene.10d",
+      "sha256": "a5c5e12a42eed57e8e8298b23b9fe3cbd42678c9a697a351f2840b237b475c73",
+      "bytes": 9600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/right-posterior-scalene.10d",
+      "sha256": "d4af5625fe9bf8fc17f7ead3a0470da9daf9e4e9025c7166674390df20e36b72",
+      "bytes": 5312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/right-second-rib.10d",
+      "sha256": "111e57534cab10fb23ae67ddc09a3d4d7dcc3a8079ad26b0b927bff69517e456",
+      "bytes": 6080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/anatomical-roles/right-subclavian-vein.10d",
+      "sha256": "223385b55663686ba86a305777b976ffa3348a696b77455acf0b003204ce0675",
+      "bytes": 22400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/anatomical-roles.vibe",
+      "sha256": "96c2660f1e519961ba52f41d0cbe6eeed909d3b20bb0a57b95e940a465d8bf2d",
+      "bytes": 98759
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/author.py",
+      "sha256": "c0e0e4a140ec7f94aa99df8208c535929190269b12f61c8868a98edf8efbb411",
+      "bytes": 14272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/complete.py",
+      "sha256": "47839adc7b63ba75870c313db31fa2d437bc851b94f384dd301bcce54db97045",
+      "bytes": 6986
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/gross-reference.vibe",
+      "sha256": "f5923e76bda5a348a00c82bfca22d0e0db7fc8709e0e7a005858fe3a58474ab9",
+      "bytes": 1008554
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/left-carotid-contents.vibe",
+      "sha256": "3894c42f8c8a4c2943d7dce843d17a099495e715d94b283db088188bab79dd47",
+      "bytes": 59900
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/left-carotid-interface.vibe",
+      "sha256": "675f4806674bb44ba6fc42e9d2c4bb0db5bccea4e9659ba71485f69a1863701d",
+      "bytes": 39801
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/left-carotid-populated.vibe",
+      "sha256": "e3adeba26e3e93f00bbaa07aac711a687b62a29691ec962d089f137b62f83007",
+      "bytes": 98326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/left-interscalene-contents.vibe",
+      "sha256": "8ac91c88435ec593fa5049f207f2c69ff22c2a8b83a91eeb7d6766630318d9d7",
+      "bytes": 51597
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/left-interscalene-interface.vibe",
+      "sha256": "0ae4c816fcc5a8da8b8ebadfdaf04bc74cbbc779e3f504edd06745c21e0dc910",
+      "bytes": 37274
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/left-interscalene-populated.vibe",
+      "sha256": "8e01add470d329981db3c7902aacda87640474a8ecea51873be158a00936be14",
+      "bytes": 87486
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/mid-visceral-contents.vibe",
+      "sha256": "82075465ad9f248a2aedb0366e9dca818b26debe1785d5375eb5a9000e8a30cc",
+      "bytes": 62038
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/mid-visceral-interface.vibe",
+      "sha256": "84927cf3d8ecb17c1e60a474fb430cb1f3f726f070912fc3634efeabc8c0aab8",
+      "bytes": 38867
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/mid-visceral-populated.vibe",
+      "sha256": "a7a86c0733f7ab5f66202e3c34083e3d3359ae2828a2c61ad23228615eaa32c9",
+      "bytes": 99528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/native_cap_audit.py",
+      "sha256": "2efdfcefa74c8369a3aa6c0b32040edf187d2e2041460c1abcde9e8121d20556",
+      "bytes": 12376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/physical.py",
+      "sha256": "cb36d44186a002b5c70cefa86046f7d55e3a89300415fedb5db429f5080f9641",
+      "bytes": 8224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/profiles.py",
+      "sha256": "2a6d2e7815882e06d1aaa231eea0a7b3b676b66a72f84e27871243de03d4bc2d",
+      "bytes": 12708
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/right-carotid-contents.vibe",
+      "sha256": "07754582551439189cb3db565fcab0264a82089a10fcae2aed42e55598b986ea",
+      "bytes": 58222
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/right-carotid-interface.vibe",
+      "sha256": "ecaac4e9a9f56089f3c3c418f6145882dcf941dadff90fc32474fb8f40e56d7e",
+      "bytes": 38669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/right-carotid-populated.vibe",
+      "sha256": "b2b2f9b1ef88108c01cae2479ed3d4c03825c15863d719ca2c898b4afd306234",
+      "bytes": 95514
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/right-interscalene-contents.vibe",
+      "sha256": "47c1f7d881bed3ad16ae3d3814ac2cd7bd45a4b05acb9b2476a3c75c089a0621",
+      "bytes": 50188
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/right-interscalene-interface.vibe",
+      "sha256": "6b7bf7e7e1dc3428019434353afb55b4e3844fd56ba2140178991d001c0ea328",
+      "bytes": 36271
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/right-interscalene-populated.vibe",
+      "sha256": "01d3d1479f7f3e27c9af581be5cc0e64334a439ae0448e782e3e544bf34f2986",
+      "bytes": 85071
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/semantics.py",
+      "sha256": "d8a7109c69473769a7e1a67fe9020aa84b82dd87344173f13f0a07ae350a6c1b",
+      "bytes": 10895
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/authoring/whole.vibe",
+      "sha256": "d3acbceffcec8799c990383cc4ee72139bf86b93db651dffd0907b613c8290c3",
+      "bytes": 1094860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/rights/authorship.n3",
+      "sha256": "0fdc13ba44d7db72d3726cbaa3974b6d7c7e68ee3af2f0f067c206490bfcb471",
+      "bytes": 648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/axial-cervical-fascial-compartments-carotid-sheath.json",
+      "sha256": "a9e731993deb1cbc32ec941505a3ec6dcb69316f9880c6269f8abe183a92c4ee",
+      "bytes": 1067
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/coronal-mastication-pterygoid-scalene.json",
+      "sha256": "52d5f28067bde2804b606be6914ae9ff84ff8033ced1c6ae7e3e3d0f66417bb6",
+      "bytes": 1069
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/left-carotid-contents.json",
+      "sha256": "3191b58c8b0b8360bb4faad7e7710aa8f3e0f2ce6ccf2155c9afc59f3cc7c87f",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/left-carotid-interface.json",
+      "sha256": "62cd57de2ce95492f6533ebb560967ab677eec19111742bee44b0dd9b1abb20f",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/left-carotid-populated.json",
+      "sha256": "540fb57fc7a733d1bcd24f430ef3334ed43dd4ea439687543e73b60c4180ab79",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/left-interscalene-contents.json",
+      "sha256": "aec9bc63b2856527e54d12165c9274825654fc1c661dfe2e27d71495c91fdb2b",
+      "bytes": 1466
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/left-interscalene-interface.json",
+      "sha256": "588e449f696f016fb9a68a02ae7d5dd77af77c286da30186b1123b415dbd0bd0",
+      "bytes": 1445
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/left-interscalene-populated.json",
+      "sha256": "076d35091ac04cc83b67780977026ddf300c6c407738fc9941c00c4b411052a0",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/mid-visceral-contents.json",
+      "sha256": "b19da1f8aad4f0e99674bd4d2a6418609a29acebb122f40416678bedf33fa300",
+      "bytes": 1473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/mid-visceral-interface.json",
+      "sha256": "dcbf1416c7360e068ea6e9e348c8b3b11da8ebbd57b8b12dcac7c4d851a3ed0c",
+      "bytes": 1450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/mid-visceral-populated.json",
+      "sha256": "5f631f12e628e4607a37fc6a7dcd83e108ba6927cdf3d4161bf271078f38af53",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/midsagittal-oral-hyoid-prevertebral.json",
+      "sha256": "5e214aa2dfcb17bc0c48a7bc6430ccaaf2cc61a68fb5240b70937d2cd3d3af00",
+      "bytes": 1065
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/right-carotid-contents.json",
+      "sha256": "1b704756cb3c24ac3d1c81ca19fc31605710019973107c7f64fb5abf5a81e48d",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/right-carotid-interface.json",
+      "sha256": "105669ef08d011de236b0ac1d5731321143fa5732be22c7b41ead7c80ede93e2",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/right-carotid-populated.json",
+      "sha256": "9b26cacafb1c68dcf9d70faab89903656e75f31664dfc0c1c2834a8f309cd2e1",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/right-interscalene-contents.json",
+      "sha256": "ebed2ebf1a06e6c05a16f60ddc2f359c0759231c03c14c599e60ae1ac1d58132",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/right-interscalene-interface.json",
+      "sha256": "5c368f573ef8edc11ed89007fcf2420bbda6eeb925fff29ccbf56cecc89bbcae",
+      "bytes": 1448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/export/sections/right-interscalene-populated.json",
+      "sha256": "d4a461f1548894d9d69b4be60b1d74ffd7963c4ed184e9727722be957935ac01",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-carotid-populated.log",
+      "sha256": "7055daade5b516a876b6d3597df9ac6dc14e01622fea88e9b86162f853cb2400",
+      "bytes": 151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-interscalene-populated.log",
+      "sha256": "59660b6f76cfb2080d4f12f542cddb3829126dba256ae04002fa3eddc1a790a5",
+      "bytes": 156
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/mid-visceral-populated.log",
+      "sha256": "e88a5f4328f319be809ada622559f99080bc87c7b9f30c80e651d8cf0c507de7",
+      "bytes": 151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-carotid-populated.log",
+      "sha256": "47266eb85764fa47d4ff521343d77a446606de3d608f68f4fc5476a1ffd3dd7e",
+      "bytes": 152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-interscalene-populated.log",
+      "sha256": "23f270f51a800627c318a1fd399c22f9f5099792d1ff86c070eafaee23fe0eb0",
+      "bytes": 157
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-carotid-populated/front-view-assumed.png",
+      "sha256": "329ac5ede46fd7fda849a45116447d40da09e4ebd5ad31bde628166c9977e0e9",
+      "bytes": 100640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-carotid-populated/index.html",
+      "sha256": "e78ef0f399b5ed82d0b7c70aed71d04e8279b5ad6c7c1ee5d1d1226c81197f11",
+      "bytes": 444852
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-carotid-populated/review-receipt.json",
+      "sha256": "3ce9db70c7f91536e46ec2cd3b36b2f05b28aa4c98c6be2985e610e3ad78e38c",
+      "bytes": 3757
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-carotid-populated/side-view-assumed.png",
+      "sha256": "e3df0e930b711f2c9d7dffc64292f1b9569706880f84e8d2d7a21b7664a46a85",
+      "bytes": 109400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-carotid-populated/three-quarter-view-assumed.png",
+      "sha256": "d71d3dccaa52697ea4ede9e8f9be35ce78226fd6d9e59dbaa21e79be358c560b",
+      "bytes": 106643
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-interscalene-populated/front-view-assumed.png",
+      "sha256": "6da0ca24964c05a24af97ae2e5d3241c7074ba2cb035fb513bea25b4a86ee6a0",
+      "bytes": 162018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-interscalene-populated/index.html",
+      "sha256": "13c35d15117744c09cdfb26b7b0965ba7d7e5d2e7d6fced2e18b982e4b9bd6f9",
+      "bytes": 622804
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-interscalene-populated/review-receipt.json",
+      "sha256": "744ff8c2ce89840e32eae4a08a3eb9e53080598d0a8cbabf2ec09fda361c1369",
+      "bytes": 3786
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-interscalene-populated/side-view-assumed.png",
+      "sha256": "34ded67520e7dc8f0814ced9c7846229d723f6db7adc3b473a0b10bf1b155a2d",
+      "bytes": 112019
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/left-interscalene-populated/three-quarter-view-assumed.png",
+      "sha256": "49afda45aae4d266f1d6cd2f280140545f539af4363f313c906f2bf65c11a436",
+      "bytes": 176079
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/mid-visceral-populated/front-view-assumed.png",
+      "sha256": "0e23d2641ff928ea1244f134478bd9e9c7699f1770fc1c1169be9166c5f107d6",
+      "bytes": 102362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/mid-visceral-populated/index.html",
+      "sha256": "372d4371887406d1027e9ffcbb738c14ddbea2a19577aa2a3ce5b8db8d37dddf",
+      "bytes": 432387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/mid-visceral-populated/review-receipt.json",
+      "sha256": "2f115ca987d13db0457aeea8f4dadb3f5fb26e15fff59b87abab33e02600f3a4",
+      "bytes": 3696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/mid-visceral-populated/side-view-assumed.png",
+      "sha256": "4983d77bb5e7971a415771d3f986b3895469abe3e38c70b77220ead9d8f9a050",
+      "bytes": 103178
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/mid-visceral-populated/three-quarter-view-assumed.png",
+      "sha256": "0ccb1d2564e1340f5baf672d0607b2cb3ce7d812c5a41be3efa50bf810a08211",
+      "bytes": 101841
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-carotid-populated/front-view-assumed.png",
+      "sha256": "fc88044e0d3c71942162b346754c521403fc59de2c415952c87c727aa297b3ae",
+      "bytes": 103230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-carotid-populated/index.html",
+      "sha256": "d689d266e5f5e6a9d53bbf264eb4f9821443c9d7b7bd8adef134a976250b9b07",
+      "bytes": 447242
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-carotid-populated/review-receipt.json",
+      "sha256": "76bcfaac1a47bf9d81ee8b3c4c2e8707dfa3465554c97d45d1116bb58de41a99",
+      "bytes": 3752
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-carotid-populated/side-view-assumed.png",
+      "sha256": "9ac364c9bf891a74c26db683ccb9bffdbfac4f8c9d28d7eed2e60409e6939709",
+      "bytes": 108460
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-carotid-populated/three-quarter-view-assumed.png",
+      "sha256": "5369e41c4899654bc3dce2e14f589af9a18fc2a8d006f6e0141eca678ee54b3c",
+      "bytes": 106786
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-interscalene-populated/front-view-assumed.png",
+      "sha256": "ceba14ab8bc67b650114555909aca6a9eb5fc7f5183268a3ebd53b5ad9ba90cd",
+      "bytes": 183995
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-interscalene-populated/index.html",
+      "sha256": "e3df73ec8b8b6494838a96c770d0dc0af333841ec774a706a93693cd44937244",
+      "bytes": 784306
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-interscalene-populated/review-receipt.json",
+      "sha256": "298f19777facb26119cb80d4f10f965f7d57cbe39bab649c635e60a2e2f697c0",
+      "bytes": 3781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-interscalene-populated/side-view-assumed.png",
+      "sha256": "0a5f9c6091db00748a1433a7499863fe9cb04020bd2f1f01ce851652d28bdf99",
+      "bytes": 157500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/musc-head-neck-complete-r3/canonical/supplementary/right-interscalene-populated/three-quarter-view-assumed.png",
+      "sha256": "57fb0532797cdc9cc60551e91230302f7d0d0dd1356b56ff428dce361895e5d2",
+      "bytes": 229748
+    }
+  ]
+}

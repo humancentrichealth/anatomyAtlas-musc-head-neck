@@ -1,0 +1,9 @@
+{
+  "job": "MUSC-HEAD-NECK",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-facial-expression-mastication-suprahyoid-infrahyoid-sternocleidomastoid-scalene-and-deep-prevertebral-suboccipital-muscles-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Bilateral facial expression, mastication, supra- and infrahyoid, cervical, prevertebral and suboccipital muscles. The preserved pretracheal, carotid and interscalene regions distinguish visceral tissues, vessel walls, neural tissue and residual anatomical clearance.",
+  "openScope": "Synthetic adult reference with authored muscle thickness and fascial spans. The intrasheath arterial, venous, tracheal and oesophageal lumina retain their separate identities. The scored regions are registered occupied connective-tissue dissection interfaces. The model uses a representative internal jugular and vagal relation. Subclavian vein remains anterior to anterior scalene. Patient-specific variation, fluid perfusion, cranio-cervical muscle force and clinical acceptance remain pending.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave80\\musc-head-neck-complete-r3"
+}
